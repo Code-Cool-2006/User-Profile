@@ -1,0 +1,155 @@
+.card {
+  width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  position: relative;
+  margin: 20px 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(
+    135deg,
+    rgb(66, 133, 244) 1%,
+    rgb(155, 48, 255) 50%,
+    rgb(217, 70, 139) 65%,
+    rgb(70, 210, 233) 90%
+  );
+  transition: all 0.3s ease-in-out;
+}
+.card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+  transform: translateY(-6px);
+}
+
+.avatar {
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  position: relative;
+  background-color: white;
+  object-fit: cover;
+  transition: transform 0.5s ease, border-radius 0.3s ease;
+  display: block;
+  margin: 0 auto 16px auto;
+}
+
+.card:hover .avatar {
+  transform: scale(1.1);
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+.card:hover .avatar {
+  top: auto;
+}
+.user-info {
+  padding: 24px;
+  text-align: center;
+}
+
+.user-info h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 24px;
+  color: #333;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.user-info p {
+  margin: 4px 0;
+  color: #000000;
+  font-size: medium;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+  text-transform: capitalize;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+.user-info input {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #c33a3a;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+  text-transform: capitalize;
+  word-wrap: break-word;
+  text-align: center;
+}
+
+.user-info button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+  text-transform: capitalize;
+  word-wrap: break-word;
+  text-align: center;
+  display: inline-block;
+  margin-top: 10px;
+  margin-left: auto;
+}
+
+.user-info button:hover {
+  background-color: #0056b3;
+}
+
+.add-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #218838;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: 80px; /* To account for the fixed button */
+}
